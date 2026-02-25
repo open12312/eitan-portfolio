@@ -1,0 +1,8 @@
+{
+  "name": "eitan-portfolio",
+  "version": "1.0.0",
+  "description": "Eitan Begayev - AI Master Portfolio",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
